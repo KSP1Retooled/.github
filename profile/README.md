@@ -18,8 +18,7 @@ your OS below:
 
 The launcher will take care of patching KSP with any retooled version. Once the game
 is patched you can either run KSP through the launcher or start through Steam/CKAN
-like you normally do. Do note that MacOS Gatekeeper may not initially trust our patcher,
-but should have no issues after you authorize it once.
+like you normally do.
 
 ## Reporting Issues
 Running into an issue? Have a bug fix request or feature request?

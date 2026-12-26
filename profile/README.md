@@ -1,5 +1,7 @@
 # KSP Retooled
 
+<img src="https://github.com/KSP1Retooled/.github/blob/main/Retooled%20Logo.svg" width="100" alt="Logo">*
+
 <a href="https://discord.gg/fF2pWrKAts" rel="nofollow"><img src="https://badgen.net/discord/online-members/fF2pWrKAts?icon=discord"></a>
 
 KSP Retooled is a community made continuation of Kerbal Space Program.
@@ -35,3 +37,5 @@ though.
 Otherwise, for the moment most mods work!  You can generally set your CKAN (yes it works, we 
 identify as 1.13.0) compatibility to 1.12.5 and other than hardlocks, things load!  Not EVERYTHING
 though.  Hardcoded version locks will remain an issue until authors deal with them.
+
+###### *Logo created by Diegore on the KSP Retooled discord server.
